@@ -90,10 +90,10 @@ From your query results, **select ONE passenger** to research in depth.
 
 **✅ Good Sources:**
 - Encyclopedia Titanica (most comprehensive Titanic database)
-- Historical archives and museums
+- Historical archives and museum websites
 - Academic articles or books
 - Newspaper archives
-- Genealogy websites with primary documents
+- Genealogy websites
 - Official Titanic survivor testimonies
 
 **❌ NOT Allowed:**
@@ -165,7 +165,7 @@ Write **at least 3 paragraphs** (5-8 sentences each) in a markdown cell in your 
 
 ---
 
-## Part 4: Reflection Questions
+## Part 4: Reflection Questions (answer at least 3 of the 4)
 
 Answer these questions in your notebook (at least 2-3 sentences each):
 
@@ -175,9 +175,7 @@ Answer these questions in your notebook (at least 2-3 sentences each):
 
 3. **Historical Connection:** What surprised you most about your passenger's story? How did learning about a real person change your perspective on the Titanic disaster?
 
-4. **Data vs. Stories:** The database shows numbers and categories, but your research revealed a real person's story. How did these two types of information work together to give you a fuller picture?
-
-5. **Information Literacy:** In an age of AI and quick answers, why is it important to find and evaluate original sources yourself?
+4. **Information Literacy:** In an age of AI and quick answers, why is it important to find and evaluate original sources yourself?
 
 ---
 
@@ -191,7 +189,7 @@ Before submitting, make sure your notebook includes:
 - [ ] Statement of which passenger you chose and why
 - [ ] At least 3 paragraphs written about your passenger
 - [ ] At least 2 legitimate sources cited properly
-- [ ] Answers to reflection questions (at least 3 of the 5)
+- [ ] Answers to reflection questions (at least 3 of the 4)
 - [ ] Professional formatting with clear headers and organization
 
 ---
@@ -244,9 +242,9 @@ display(results)
 
 This extension task will be evaluated on:
 
-- **SQL Skills (30%):** Query correctly filters for survivors matching your criteria
+- **SQL Skills (20%):** Query correctly filters for survivors matching your criteria
 - **Research Quality (30%):** Found legitimate sources with specific, relevant information
-- **Writing (25%):** Clear, organized paragraphs with proper citations
+- **Writing (35%):** Clear, organized paragraphs with proper citations
 - **Reflection (15%):** Thoughtful answers showing critical thinking
 
 ---
